@@ -1,0 +1,40 @@
+[
+  {
+    "exit_radius_mm": 5.0,
+    "eye_radius_mm": 2.0,
+    "dz_mm": 5.0,
+    "field_degrees": [
+      40,
+      30
+    ],
+    "threshold": 0.8,
+    "horizontal_centerline_width_mm": 3.6799999999999997,
+    "sampled_eyebox_area_mm2": 9.806000000000001,
+    "target_rectangle_mm": [
+      6,
+      4
+    ],
+    "target_worst_throughput": 0.2061486927072319,
+    "target_pass": false,
+    "grid_spacing_mm": 0.02
+  },
+  {
+    "exit_radius_mm": 7.0,
+    "eye_radius_mm": 2.0,
+    "dz_mm": 5.0,
+    "field_degrees": [
+      40,
+      30
+    ],
+    "threshold": 0.8,
+    "horizontal_centerline_width_mm": 7.920000000000001,
+    "sampled_eyebox_area_mm2": 46.479600000000005,
+    "target_rectangle_mm": [
+      6,
+      4
+    ],
+    "target_worst_throughput": 0.8218106811208661,
+    "target_pass": true,
+    "grid_spacing_mm": 0.02
+  }
+]
