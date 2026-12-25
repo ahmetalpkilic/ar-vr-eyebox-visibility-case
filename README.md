@@ -8,6 +8,8 @@
 
 **Professor:** Each image direction sends a bundle through the exit pupil. Away from its design plane, those bundles shift in different directions. Your eye can collect the central bundle while clipping a corner bundle. A larger exit pupil gives the bundles more room, but this calculation assumes the same irradiance and says nothing about the power needed to supply it.
 
+**December 25 — [Lab 2: axial fit tolerance](LAB2.md):** the fixed 7 mm design accepts |Δz| ≤ 5.168078 mm; at 6 mm the target throughput falls to 0.686292. Independently run `python3 eye_relief.py`.
+
 ## Case brief — December 24–30, 2026
 
 **Field problem:** a worker using a near-eye maintenance overlay loses peripheral instructions when the glasses shift. **Stakeholder:** the display optical engineer and headset fit engineer. This is an illustrative engineering brief motivated by published near-eye vignetting research, not a measured customer incident or commercial product specification.
@@ -30,7 +32,7 @@ Install once in a virtual environment with `python3 -m pip install -r requiremen
 sh run_demo.sh
 ```
 
-This runs five tests and regenerates the figure and JSON. Tested with Python 3.9, NumPy 2.0.2, Matplotlib 3.9.4. No network, random seed, external data or credentials are needed after installation.
+This runs eight tests and regenerates both completed labs’ figures and JSON. Tested with Python 3.9, NumPy 2.0.2, Matplotlib 3.9.4. No network, random seed, external data or credentials are needed after installation.
 
 **Change one knob:** `sh run_demo.sh --exit-radius 6 --out results/radius6`. Compare the minimum target throughput and centerline width with the 7 mm candidate. Spend 5 minutes predicting, 10 running/reading, 15 changing the radius and 15 explaining your decision.
 
@@ -102,7 +104,7 @@ This repository holds one case and three independently runnable 30–60 minute l
 | Local date | Milestone | Status |
 |---|---|---|
 | Dec 24 | Lab 1: pupil position → visibility; exit-pupil radius | Complete |
-| Dec 25 | Lab 2: eye-relief tolerance and 3D eyebox slices | Planned |
+| Dec 25 | [Lab 2: eye-relief tolerance and 3D eyebox slices](LAB2.md) | Complete |
 | Dec 26 | Lab 3: noisy photometric threshold versus known geometry | Planned |
 | Dec 27–29 | Same-case sampling, fit-tolerance and acceptance checks | Planned |
 | Dec 30 | Figure-led weekly investigation, limitations and professor answer | Pending |

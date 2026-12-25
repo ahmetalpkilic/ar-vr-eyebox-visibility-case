@@ -1,0 +1,32 @@
+{
+  "exit_radius_mm": 7.0,
+  "eye_radius_mm": 2.0,
+  "field_degrees": [
+    40,
+    30
+  ],
+  "target_rectangle_mm": [
+    6,
+    4
+  ],
+  "threshold": 0.8,
+  "maximum_absolute_offset_mm": 5.168078313953963,
+  "slices": [
+    {
+      "offset_mm": 0.0,
+      "target_worst_throughput": 1.0,
+      "target_pass": true
+    },
+    {
+      "offset_mm": 5.0,
+      "target_worst_throughput": 0.8218106811208661,
+      "target_pass": true
+    },
+    {
+      "offset_mm": 6.0,
+      "target_worst_throughput": 0.6862919212677968,
+      "target_pass": false
+    }
+  ],
+  "assumption": "ideal geometry, not measured fit or visual performance"
+}

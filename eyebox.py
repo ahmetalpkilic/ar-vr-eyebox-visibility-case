@@ -32,7 +32,8 @@ def worst_field(x, y, exit_radius=5.0, eye_radius=2.0, dz=5.0):
     field bundle shifts by dz*tan(theta). The farthest field corner sets
     minimum overlap; this is exact for this ideal circular-bundle model.
     """
-    sx, sy = abs(dz)*np.tan(np.deg2rad([20., 15.]))
+    a, b = np.tan(np.deg2rad([20., 15.]))
+    sx, sy = np.abs(dz)*a, np.abs(dz)*b
     d = np.hypot(np.abs(x)+sx, np.abs(y)+sy)
     return throughput(d, exit_radius, eye_radius)
 
